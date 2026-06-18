@@ -10,6 +10,30 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/projects/",
   },
+  description: "A collection of projects by Maksym Tarashchan.",
+  creator: "Maksym Tarashchan",
+  publisher: "Maksym Tarashchan",
+  openGraph: {
+    type: "website",
+    url: "https://infinitive.cc/projects/",
+    siteName: "infinitive.cc",
+    title: "Maksym - Projects",
+    description: "A collection of projects by Maksym Tarashchan.",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "infinitive.cc",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "infinitive.cc",
+    description: "A collection of projects by Maksym Tarashchan.",
+    images: ["/og.png"],
+  },
 };
 
 export default function Home() {

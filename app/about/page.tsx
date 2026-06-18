@@ -8,6 +8,34 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/about/",
   },
+  description:
+    "Learn more about Maksym Tarashchan, including his education, professional experience and current occupation.",
+  creator: "Maksym Tarashchan",
+  publisher: "Maksym Tarashchan",
+  openGraph: {
+    type: "website",
+    url: "https://infinitive.cc/about/",
+    siteName: "infinitive.cc",
+    title: "Maksym - About Me",
+    description:
+      "Learn more about Maksym Tarashchan, including his education, professional experience and current occupation.",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "infinitive.cc",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "infinitive.cc",
+    description:
+      "Learn more about Maksym Tarashchan, including his education, professional experience and current occupation.",
+    images: ["/og.png"],
+  },
 };
 
 export default function Home() {

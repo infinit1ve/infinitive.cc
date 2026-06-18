@@ -55,7 +55,6 @@ export default function Home() {
     <>
       <TopBar />
       <div className="p-10 flex gap-8 flex-col">
-        <h1 className="sr-only">About Me</h1>
         <p className="text-2xl">Hello wanderer!</p>
         <p>
           I&#39;m a person who likes computers, figuring out how things work,

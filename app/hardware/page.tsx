@@ -7,6 +7,31 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/hardware/",
   },
+  description: "A short rundown of the hardware I use on a daily basis.",
+  creator: "Maksym Tarashchan",
+  publisher: "Maksym Tarashchan",
+  openGraph: {
+    type: "website",
+    url: "https://infinitive.cc/hardware/",
+    siteName: "infinitive.cc",
+    title: "Hardware",
+    description: "A short rundown of the hardware I use on a daily basis.",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "infinitive.cc",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "infinitive.cc",
+    description: "A short rundown of the hardware I use on a daily basis.",
+    images: ["/og.png"],
+  },
 };
 
 export default function Home() {
