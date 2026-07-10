@@ -48,7 +48,7 @@ export default function Home() {
     },
     {
       name: `Apple iPad 10"`,
-      property1: "32GB",
+      property1: "64GB",
       property2: "Silver",
     },
     {

@@ -44,7 +44,7 @@ export default function Home() {
       name: "School internship as an editor",
       place: "Quotenmeter GmbH",
       url: "https://quotenmeter.de",
-      timeframe: "02/2026 - now",
+      timeframe: "02/2026 - 07/2026",
       skill1: "Researched, wrote, and published editorial content",
       skill2: "Edited and proofread of articles published on a media platform",
     },
