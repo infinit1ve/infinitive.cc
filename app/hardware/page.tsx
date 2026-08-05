@@ -37,6 +37,11 @@ export const metadata: Metadata = {
 export default function Home() {
   const dailyDrivers = [
     {
+      name: "Apple MacBook Air",
+      property1: "M5",
+      property2: "24GB RAM",
+    },
+    {
       name: "ASUS Vivobook S14X OLED",
       property1: "i5-12500H",
       property2: "16GB RAM",

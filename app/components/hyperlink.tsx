@@ -16,7 +16,7 @@ export default function Hyperlink({ name, url, external = false }: props) {
     >
       {name}
       {external ? (
-        <Image className="size-2" src={arrow} alt="infinitive.cc logo" />
+        <Image className="size-2" src={arrow} alt="Arrow top right" />
       ) : null}
     </Link>
   );

@@ -6,8 +6,8 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://infinitive.cc"),
   title: {
-    default: "Maksym - Student & Hobbyist Developer | infinitive",
-    template: "%s | infinitive",
+    default: "Maksym Tarashchan • Student & Hobbyist Developer",
+    template: "%s • infinitive",
   },
   description:
     "Personal corner of the internet. Projects, hardware tinkering, and notes from someone who learns by doing.",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://infinitive.cc",
     siteName: "infinitive.cc",
-    title: "Maksym - Student & Hobbyist Developer",
+    title: "Maksym Tarashchan • Student & Hobbyist Developer",
     description:
       "Personal corner of the internet. Projects, hardware tinkering, and notes from someone who learns by doing.",
     images: [
@@ -53,7 +53,6 @@ export default function RootLayout({
       "https://github.com/infinit1ve",
       "https://linkedin.com/in/maksym-tarashchan/",
       "https://www.instagram.com/m.taraschan/",
-      "https://bsky.app/profile/infinitive.cc",
     ],
   };
   return (

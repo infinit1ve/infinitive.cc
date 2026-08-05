@@ -67,7 +67,7 @@ export default function Home() {
       <div className="p-10 flex gap-1 flex-col">
         <h1 className="sr-only">Projects</h1>
         <p className="text-2xl">Some of my work</p>
-        <p>It&#39;s not much, but it&#39;s honest work</p>
+        <p>Things revolving around my homelab and personal projects. Beginning to learn swift.</p>
       </div>
       <Projects project={projects} />
     </>
