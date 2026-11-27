@@ -16,11 +16,6 @@ export default function Home() {
       external: true,
     },
     {
-      name: "Matrix",
-      url: "https://matrix.to/#/@max:infinitive.cc",
-      external: true,
-    },
-    {
       name: "GitHub",
       url: "https://github.com/infinit1ve",
       external: true,
